@@ -1,0 +1,28 @@
+.skin-type-picker { margin-top:70px; padding:25px 28px 28px; background:#e7ece4; }
+.skin-type-picker .eyebrow { margin-bottom:18px; }
+.skin-type-options { display:grid; grid-template-columns:repeat(5,1fr); gap:10px; }
+.skin-type-options button { min-height:74px; border:1px solid #cbd4ca; background:transparent; color:var(--ink); padding:13px 14px; display:flex; justify-content:space-between; align-items:flex-end; text-align:left; font:12px 'DM Sans',sans-serif; }
+.skin-type-options button span { color:var(--coral); font:20px 'Playfair Display',serif; }
+.skin-type-options button.active { background:var(--ink); border-color:var(--ink); color:var(--paper); }
+.no-results { border:1px dashed var(--line); padding:45px; color:var(--muted); font-size:13px; text-align:center; }
+:root { --ink:#30261d; --muted:#756b5e; --paper:#ffffff; --line:#d8d2c6; --coral:#718044; }
+.wordmark { font-size:0; }
+.wordmark:after { content:'Praise the Skin'; font:600 28px 'Playfair Display',serif; letter-spacing:-.05em; }
+.wordmark span { display:none; }
+.announcement span { color:#d8c994; }
+.hero-copy { background:#f4f1e8; }
+.hero-image { background:#c4ccb0; }
+.collection, .skin-type-picker { background:#e1e7d5; }
+.skin-type-options button { border-color:#bdc8a9; }
+.product-image.peach { background:#d8c4a8; }
+.product-image.mint { background:#c1cdaa; }
+.product-image.lavender { background:#c9c0aa; }
+.product-image.lemon { background:#d6cf9c; }
+.best-badge { background:#718044; }
+footer { background:#b9a486; }
+@media (max-width:700px) {
+  .skin-type-picker { margin-top:55px; padding:22px 16px; }
+  .skin-type-options { grid-template-columns:repeat(2,1fr); }
+  .skin-type-options button:first-child { grid-column:span 2; }
+  .filter-row { margin-top:38px; }
+}
